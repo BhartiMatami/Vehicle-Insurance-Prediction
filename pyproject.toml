@@ -1,0 +1,11 @@
+[project]
+name="src"
+version="0.0.1"
+description = "An MLOps Project for productionizing models"
+authors = [{name = "Bharti Matami", email= "bhartimatami@gmail.com"}]
+
+[tool.setuptools]
+packages = {find = {}}
+
+[tool.setuptools.dynamic]
+dependencies = {file = "requirements.txt"}
